@@ -2,6 +2,8 @@
 
 I built a Windows domain in VirtualBox, filled it with more than 1,000 test users, and replaced one flat list of accounts with a structure where department groups decide access.
 
+Read the full write-up on Medium: [I Gave 1,000 Fake Employees a Real Access Model in Active Directory](https://medium.com/@jlouis26/i-gave-1-000-fake-employees-a-real-access-model-in-active-directory-f5cde70673c5)
+
 ![Lab architecture](images/architecture.png)
 
 ## At a glance
